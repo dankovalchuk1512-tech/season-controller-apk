@@ -1,0 +1,2 @@
+rootProject.name = "SeasonController"
+include ':app'
