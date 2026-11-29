@@ -1,14 +1,23 @@
-package com.example.sitecontroller;
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-import android.os.Bundle;
-import androidx.appcompat.app.AppCompatActivity;
+    <uses-permission android:name="android.permission.INTERNET" />
 
-public class MainActivity extends AppCompatActivity {
-    private static final String WORKER_URL = "https://season-sync.ctrlvstudiosua.workers.dev";
-    private static final String SECRET_TOKEN = "Bearer my_site_key_9842_xZ";
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_season"
+        android:roundIcon="@drawable/ic_season"
+        android:label="Season Controller"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-    }
-}
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+</manifest>
